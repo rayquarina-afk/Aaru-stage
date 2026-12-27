@@ -46,3 +46,6 @@ state_schema:
 
 # Whether to publish as 'Anonymous' instead of under your username.
 is_anonymous: false
+
+github_path: 'https://github.com/rayquarina-afk/Aaru-stage'
+
